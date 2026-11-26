@@ -1,1 +1,68 @@
-[]
+[
+  {
+    "publicationNumber": "OEV-38fdd474-c51a-4717-8b37-b23d2ab63556",
+    "title": "SIEM/SOC: ESET Endpoint Protection (EDR)",
+    "buyerName": "Universitätsmedizin Greifswald KöR",
+    "country": "DEU",
+    "publicationDate": "2026-11-25",
+    "deadline": null,
+    "noticeType": "can-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "48000000"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Aufrüstung der bestehenden Antivirus- durch eine\nEDR/MDR-Schutzlösung, die auch das Verhalten der versorgten Geräte auf Auffälligkeiten untersucht und im Zusammenspiel mit menschlichem Fachwissen Cyberbedrohungen begegnet.",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=38fdd474-c51a-4717-8b37-b23d2ab63556",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=38fdd474-c51a-4717-8b37-b23d2ab63556",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "koerp-oer-land",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "38fdd474-c51a-4717-8b37-b23d2ab63556",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "17489",
+      "city": "Greifswald"
+    },
+    "source": "oeffentlichevergabe.de"
+  },
+  {
+    "publicationNumber": "OEV-26079850",
+    "title": "Verlängerung ESET ENDPOINT PROTECTION",
+    "buyerName": "Universitätsmedizin Greifswald KöR",
+    "country": "DEU",
+    "publicationDate": "2026-11-25",
+    "deadline": null,
+    "noticeType": "can-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "48000000-8"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Verlängerung ESET ENDPOINT PROTECTION",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26079850",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=26079850",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": null,
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "26079850",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": null,
+      "city": "17489 Greifswald"
+    },
+    "source": "oeffentlichevergabe.de"
+  }
+]
