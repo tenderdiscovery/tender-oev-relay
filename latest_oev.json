@@ -1,5 +1,74 @@
 [
   {
+    "publicationNumber": "OEV-3772b56c-3811-406f-9b97-540c93f738db",
+    "title": "Stellenbewertung | IST-Analyse, Soll-Konzeption und Durchführung",
+    "buyerName": "Hamburger Energienetze GmbH",
+    "country": "DEU",
+    "publicationDate": "2026-11-26",
+    "deadline": null,
+    "noticeType": "can-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "72221000",
+      "79410000",
+      "79411000",
+      "79414000"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Die Hamburger Energienetze GmbH mit rund 2.500 Mitarbeitenden schreibt die IST-Analyse, Soll-Konzeption und Durchführung zur Stellenbewertung und die mögliche Einführung eines IT-Tools als SaaS-Lösung aus\nHintergrund ist eine historisch gewachsene, uneinheitliche Stellenbewertungslandschaft mit ca. 670 Stellen, unterschiedlichen Bewertungssystemen und überwiegend manuellen, excelbasierten Prozessen.\nDer Dienstleister soll ein einheitliches, transparentes, diskriminierungsfreies und rechtssicheres Stellenbewertungssystem entwickeln, das tarifliche, betriebsvereinbarte und zukünftige Anforderungen (z.B. Entgelttransparenzrichtlinie) erfüllt.\nIm Bewertungsprojekt sind u.a. Ist-Analyse, Konzeption der neuen Systematik, Einbindung aller Stakeholder (Geschäftsführung, Mitbestimmung, Gewerkschaften) und Begleitung der Verhandlungen bis zu einem neuen Regelwerk gefordert.\nIm Umsetzungsprojekt sollen u. a. eine Kommunikationsstrategie, Schulungen, Bewertung aller ca. 670 Stellen, Erstellung eines integrierten Stellenrahmens und Vergütungssystems sowie ein Konzept für die laufende Pflege und Nachbewertung realisiert werden.\nFür das IT-Tool werden Einrichtung, Integration in die Systemlandschaft, Betrieb, Support, Datensicherung, Logging, Lösch- und Rückgabekonzepte sowie die Einhaltung umfangreicher Informationssicherheits- und Datenschutzanforderungen mit Hosting in der EU verlangt.",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=3772b56c-3811-406f-9b97-540c93f738db",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=3772b56c-3811-406f-9b97-540c93f738db",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "pub-undert-la",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "3772b56c-3811-406f-9b97-540c93f738db",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "22177",
+      "city": "Hamburg"
+    },
+    "source": "oeffentlichevergabe.de"
+  },
+  {
+    "publicationNumber": "OEV-c356c10a-27eb-4cd0-bf0c-6101844c8ebd",
+    "title": "SOC Streamlead, Security Architect und TSS-G (TenneT Security Services Germany) Phase 2",
+    "buyerName": "TenneT TSO GmbH",
+    "country": "DEU",
+    "publicationDate": "2026-11-26",
+    "deadline": null,
+    "noticeType": "cn-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "72000000"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": ".\nAuftragsgegenstand\n\nTenneT baut die Security- und IAM-Fähigkeiten im Horizon Carve-out sowie die deutschen SIEM/SOC-Services weiter aus. Die ausgeschriebenen Leistungen sollen die Multi-Provider-Umsetzung fachlich und organisatorisch führen, ein konsistentes Security-Zielbild sichern und TSS-G Phase 2 bis Ende Q2 2027 mit belastbaren Ergebnissen voranbringen. Das Programm Horizon umfasst den Aufbau einer eigenständigen IT-Landschaft und die Ablösung der derzeit aus den Niederlanden bereitgestellten IT-Services. Gegenstand dieser Ausschreibung sind die damit verbundenen Security-, IAM- und SOC-relevanten Steuerungs-, Architektur- und Integrationsleistungen. Das Projekt TSS-G dient der weiteren Operationalisierung und Reifegradsteigerung der deutschen SIEM-/SOC-Services, insbesondere in den Bereichen Incident Response, Log-Onboarding, Detection Engineering, Threat Modelling und Compliance-Evidenzen.\nGesucht wird ein leistungsfähiger Auftragnehmer, der ein integriertes Team aus Streamlead, Security Architect und TSS-G/SIEM-SOC-Fachexpertise bereitstellt. Die Leistungen sind in zwei eigenständige, eng gekoppelte Leistungsbereiche bzw. Arbeitspakete gegliedert. Angebote können nur für beide Leistungsbereiche gemeinsam abgegeben werden.\n\nWeitere Einzelheiten zum Leistungsgegenstand ergeben sich insbesondere aus dem Dokument „OV02_Leistungsbeschreibung“, welches den ausgewählten Bewerbern nach Abschluss der erforderlichen Vertraulichkeitsvereinbarung (vgl. § 41 Abs. 4 SektVO) zur Verfügung gestellt wird.",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c356c10a-27eb-4cd0-bf0c-6101844c8ebd",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c356c10a-27eb-4cd0-bf0c-6101844c8ebd",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": null,
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "c356c10a-27eb-4cd0-bf0c-6101844c8ebd",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "95448",
+      "city": "Bayreuth"
+    },
+    "source": "oeffentlichevergabe.de"
+  },
+  {
     "publicationNumber": "OEV-38fdd474-c51a-4717-8b37-b23d2ab63556",
     "title": "SIEM/SOC: ESET Endpoint Protection (EDR)",
     "buyerName": "Universitätsmedizin Greifswald KöR",
