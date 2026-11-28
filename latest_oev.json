@@ -1,5 +1,39 @@
 [
   {
+    "publicationNumber": "OEV-2d72f2bf-88f4-4826-ac78-8277052e6285",
+    "title": "Plattformbasierte SaaS-Anwendungslandschaft für die Unternehmensressourcenplanung (ERP) mit einem integrierten PSA-/ERP-Kernsystem",
+    "buyerName": "PD - Berater der öffentlichen Hand GmbH",
+    "country": "DEU",
+    "publicationDate": "2026-11-27",
+    "deadline": null,
+    "noticeType": "cn-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "48400000",
+      "48451000"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Um den zukünftigen Anforderungen eines modernen Beratungsgeschäftes und den gestiegenen Bedürfnissen ihrer schnell gewachsenen Kunden- und Gesellschafterstruktur nachzukommen, hat die PD ein internes Modernisierungsprogramm aufgesetzt. Im Rahmen dessen wird in den nächsten Jahren eine durchgehende Digitalisierung und Automatisierung aller Unternehmensprozesse angestrebt. Dies betrifft nicht nur das Kerngeschäft der Unternehmensberatung, sondern auch alle Steuerungs- und Unterstützungsprozesse für die Unternehmensressourcenplanung.\nDie strategische Neuausrichtung der historisch gewachsenen und heterogenen Anwendungslandschaft, die aktuell im eigenen Rechenzentrum in Berlin betrieben wird, sieht mittelfristig folgende Transformationsstrategie vor:\n— Bereitstellung der gesamten Anwendungslandschaft im Rahmen eines Cloud-basierten „Software as a Service“-Modells\n— Plattformbasierte integrierte SaaS-Anwendungslandschaft möglichst „aus einer Hand“\n— Standardisierung, Konsolidierung und nahtlose Optimierung aller Prozesse und der Datenbasis (Fit-to-Standard-Ansatz)\n— Möglichst hohe technische und funktionale Integration mit wenigen Schnittstellen und Zusatzentwicklungen\n— Bereitstellung einer „Integrierten Intelligenz“, das heißt einer eingebetteten künstlichen Intelligenz (KI) und von Machine Learning\n— Hohe Anforderungen in den Bereichen Datenschutz, Informationssicherheit, Compliance und digitale Souveränität aufgrund der Geschäftstätigkeit bei der öffentlichen Hand in Deutschland und der kritischen Infrastruktur der PD-Gesellschafter und -Kunden.\n\nDie PD beabsichtigt mithin eine integrierte, cloudbasierte SaaS-ERP-Lösung zu beschaffen, die die geschäftskritischen Geschäftsprozesse einer mittelgroßen Unternehmensberatung vollständig abbildet. Die Lösung soll die bestehende ERP-Landschaft vollständig ablösen.\n\nDer Auftragsgegenstand umfasst dabei die Bereitstellung und Lizenzierung einer SaaS-ERP-Lösung mit den folgenden Modulen: ERP-Kernsystem (ERP), Professional Services Automation (PSA), Integrierte Unternehmensplanung (IUP) und Governance, Risk and Compliance (GRC),\nCustomer Relationship Management (CRM), Human Relations (HR), Nachhaltigkeit (EHS), Business Intelligence (BI) und Cloud-Integrations- und Entwicklungsplattform (CIE).",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=2d72f2bf-88f4-4826-ac78-8277052e6285",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=2d72f2bf-88f4-4826-ac78-8277052e6285",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "pub-undert-cga",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "2d72f2bf-88f4-4826-ac78-8277052e6285",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "10117",
+      "city": "Berlin"
+    },
+    "source": "oeffentlichevergabe.de"
+  },
+  {
     "publicationNumber": "OEV-3772b56c-3811-406f-9b97-540c93f738db",
     "title": "Stellenbewertung | IST-Analyse, Soll-Konzeption und Durchführung",
     "buyerName": "Hamburger Energienetze GmbH",
