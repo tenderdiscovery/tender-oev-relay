@@ -1,5 +1,41 @@
 [
   {
+    "publicationNumber": "OEV-a516f1db-7bdb-41fa-9383-2ed72b7f0231",
+    "title": "Funktionale Weiterentwicklung einer bestehenden Plattform und Integration souveräner Datenraumkomponenten nach Gaia-X- und IDTA-Standards im föderierten Datenraumökosystem der Bauwirtschaft.",
+    "buyerName": "Zentralverband der Deutschen Elektro- und Informationstechnischen Handwerke (ZVEH)",
+    "country": "DEU",
+    "publicationDate": "2026-11-29",
+    "deadline": null,
+    "noticeType": "cn-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "72227000",
+      "72230000",
+      "72262000",
+      "72263000"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Gegenstand dieses Vergabeverfahrens ist die funktionale Weiterentwicklung einer bestehenden Plattform und deren operative Erweiterung um souveräne Datenraumkomponenten nach Gaia-X- und IDTA-Standards. Das Projekt bewegt sich im Kontext eines föderierten Datenraumökosystems mit starkem Bezug zur Bauwirtschaft.",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=a516f1db-7bdb-41fa-9383-2ed72b7f0231",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=a516f1db-7bdb-41fa-9383-2ed72b7f0231",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "org-sub",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "a516f1db-7bdb-41fa-9383-2ed72b7f0231",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "60487",
+      "city": "Frankfurt am Main"
+    },
+    "source": "oeffentlichevergabe.de"
+  },
+  {
     "publicationNumber": "OEV-2d72f2bf-88f4-4826-ac78-8277052e6285",
     "title": "Plattformbasierte SaaS-Anwendungslandschaft für die Unternehmensressourcenplanung (ERP) mit einem integrierten PSA-/ERP-Kernsystem",
     "buyerName": "PD - Berater der öffentlichen Hand GmbH",
@@ -30,75 +66,6 @@
     "performanceLocation": {
       "postalZone": "10117",
       "city": "Berlin"
-    },
-    "source": "oeffentlichevergabe.de"
-  },
-  {
-    "publicationNumber": "OEV-3772b56c-3811-406f-9b97-540c93f738db",
-    "title": "Stellenbewertung | IST-Analyse, Soll-Konzeption und Durchführung",
-    "buyerName": "Hamburger Energienetze GmbH",
-    "country": "DEU",
-    "publicationDate": "2026-11-26",
-    "deadline": null,
-    "noticeType": "can-standard",
-    "procedureType": null,
-    "cpvCodes": [
-      "72221000",
-      "79410000",
-      "79411000",
-      "79414000"
-    ],
-    "estimatedValue": null,
-    "currency": null,
-    "description": "Die Hamburger Energienetze GmbH mit rund 2.500 Mitarbeitenden schreibt die IST-Analyse, Soll-Konzeption und Durchführung zur Stellenbewertung und die mögliche Einführung eines IT-Tools als SaaS-Lösung aus\nHintergrund ist eine historisch gewachsene, uneinheitliche Stellenbewertungslandschaft mit ca. 670 Stellen, unterschiedlichen Bewertungssystemen und überwiegend manuellen, excelbasierten Prozessen.\nDer Dienstleister soll ein einheitliches, transparentes, diskriminierungsfreies und rechtssicheres Stellenbewertungssystem entwickeln, das tarifliche, betriebsvereinbarte und zukünftige Anforderungen (z.B. Entgelttransparenzrichtlinie) erfüllt.\nIm Bewertungsprojekt sind u.a. Ist-Analyse, Konzeption der neuen Systematik, Einbindung aller Stakeholder (Geschäftsführung, Mitbestimmung, Gewerkschaften) und Begleitung der Verhandlungen bis zu einem neuen Regelwerk gefordert.\nIm Umsetzungsprojekt sollen u. a. eine Kommunikationsstrategie, Schulungen, Bewertung aller ca. 670 Stellen, Erstellung eines integrierten Stellenrahmens und Vergütungssystems sowie ein Konzept für die laufende Pflege und Nachbewertung realisiert werden.\nFür das IT-Tool werden Einrichtung, Integration in die Systemlandschaft, Betrieb, Support, Datensicherung, Logging, Lösch- und Rückgabekonzepte sowie die Einhaltung umfangreicher Informationssicherheits- und Datenschutzanforderungen mit Hosting in der EU verlangt.",
-    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=3772b56c-3811-406f-9b97-540c93f738db",
-    "lotName": null,
-    "awardedTo": null,
-    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=3772b56c-3811-406f-9b97-540c93f738db",
-    "contractDurationMonths": null,
-    "buyerEmail": null,
-    "buyerLegalType": "pub-undert-la",
-    "buyerActivity": null,
-    "contractFolderId": null,
-    "internalId": "3772b56c-3811-406f-9b97-540c93f738db",
-    "procedureCode": null,
-    "accelerated": null,
-    "performanceLocation": {
-      "postalZone": "22177",
-      "city": "Hamburg"
-    },
-    "source": "oeffentlichevergabe.de"
-  },
-  {
-    "publicationNumber": "OEV-c356c10a-27eb-4cd0-bf0c-6101844c8ebd",
-    "title": "SOC Streamlead, Security Architect und TSS-G (TenneT Security Services Germany) Phase 2",
-    "buyerName": "TenneT TSO GmbH",
-    "country": "DEU",
-    "publicationDate": "2026-11-26",
-    "deadline": null,
-    "noticeType": "cn-standard",
-    "procedureType": null,
-    "cpvCodes": [
-      "72000000"
-    ],
-    "estimatedValue": null,
-    "currency": null,
-    "description": ".\nAuftragsgegenstand\n\nTenneT baut die Security- und IAM-Fähigkeiten im Horizon Carve-out sowie die deutschen SIEM/SOC-Services weiter aus. Die ausgeschriebenen Leistungen sollen die Multi-Provider-Umsetzung fachlich und organisatorisch führen, ein konsistentes Security-Zielbild sichern und TSS-G Phase 2 bis Ende Q2 2027 mit belastbaren Ergebnissen voranbringen. Das Programm Horizon umfasst den Aufbau einer eigenständigen IT-Landschaft und die Ablösung der derzeit aus den Niederlanden bereitgestellten IT-Services. Gegenstand dieser Ausschreibung sind die damit verbundenen Security-, IAM- und SOC-relevanten Steuerungs-, Architektur- und Integrationsleistungen. Das Projekt TSS-G dient der weiteren Operationalisierung und Reifegradsteigerung der deutschen SIEM-/SOC-Services, insbesondere in den Bereichen Incident Response, Log-Onboarding, Detection Engineering, Threat Modelling und Compliance-Evidenzen.\nGesucht wird ein leistungsfähiger Auftragnehmer, der ein integriertes Team aus Streamlead, Security Architect und TSS-G/SIEM-SOC-Fachexpertise bereitstellt. Die Leistungen sind in zwei eigenständige, eng gekoppelte Leistungsbereiche bzw. Arbeitspakete gegliedert. Angebote können nur für beide Leistungsbereiche gemeinsam abgegeben werden.\n\nWeitere Einzelheiten zum Leistungsgegenstand ergeben sich insbesondere aus dem Dokument „OV02_Leistungsbeschreibung“, welches den ausgewählten Bewerbern nach Abschluss der erforderlichen Vertraulichkeitsvereinbarung (vgl. § 41 Abs. 4 SektVO) zur Verfügung gestellt wird.",
-    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c356c10a-27eb-4cd0-bf0c-6101844c8ebd",
-    "lotName": null,
-    "awardedTo": null,
-    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=c356c10a-27eb-4cd0-bf0c-6101844c8ebd",
-    "contractDurationMonths": null,
-    "buyerEmail": null,
-    "buyerLegalType": null,
-    "buyerActivity": null,
-    "contractFolderId": null,
-    "internalId": "c356c10a-27eb-4cd0-bf0c-6101844c8ebd",
-    "procedureCode": null,
-    "accelerated": null,
-    "performanceLocation": {
-      "postalZone": "95448",
-      "city": "Bayreuth"
     },
     "source": "oeffentlichevergabe.de"
   }
