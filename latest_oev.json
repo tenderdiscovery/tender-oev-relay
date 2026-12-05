@@ -1,5 +1,43 @@
 [
   {
+    "publicationNumber": "OEV-30db4f4e-a975-408f-aba2-aae475a5370e",
+    "title": "Dynamisches Beschaffungssystem \"Sanierung von Wohnungen\" (VOEK 402-22)",
+    "buyerName": "Bundesanstalt für Immobilienaufgaben",
+    "country": "DEU",
+    "publicationDate": "2026-12-04",
+    "deadline": null,
+    "noticeType": "cn-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "44115200",
+      "45211100",
+      "45311200",
+      "45331000",
+      "45421000",
+      "45430000"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Die Auftraggeberin ist Eigentümerin von Wohnungen im gesamten Bundesgebiet. Die Auftraggeberin plant, leergezogene Wohnungen, unterteilt in 16 deutschen Regionen, die in Folge des Sanierungsbedarfs nicht vermietet werden können, schnellstmöglich baulich instand setzen zu lassen. Die Sanierungsleistungen werden im Rahmen einer agilen Vorgehensweise in unterschiedlichen Umfängen der zu sanierenden Wohnungen benötigt. Die Auftraggeberin ist dabei bemüht, örtlich und räumlich vergleichbare Wohnungen zusammenfassend in einzelnen Sprints im Rahmen eines dynamischen Verfahrens zu vergeben. --- Die Leistungserbringung des jeweiligen Auftragnehmers beinhaltet sämtliche Bauleistungen, die zur technisch und handwerklich einwandfreien, schlüssel- und betriebsfertigen und allen behördlichen Anforderungen entsprechenden Sanierung der Wohnungen nach den allgemeinen Regeln der Baukunst und der Technik erforderlich sind. --- Eine Bewerbung ist bis zum Ende des dynamischen Beschaffungssystems jederzeit möglich.",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=30db4f4e-a975-408f-aba2-aae475a5370e",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=30db4f4e-a975-408f-aba2-aae475a5370e",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "anst-oer-bund",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "30db4f4e-a975-408f-aba2-aae475a5370e",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "10623",
+      "city": "Berlin"
+    },
+    "source": "oeffentlichevergabe.de"
+  },
+  {
     "publicationNumber": "OEV-58e43649-6112-479d-bfff-7a327f0047a5",
     "title": "Digitalprojekt Jahrtausendturm \"to go\"\nProgressive Web-App / Web-App und Content-Management-System",
     "buyerName": "Natur- und Kulturpark Elbaue GmbH c/o MVGM GmbH",
