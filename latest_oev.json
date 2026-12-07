@@ -1,5 +1,104 @@
 [
   {
+    "publicationNumber": "OEV-4284c5c6-9a93-41b4-9b18-e2064109144f",
+    "title": "Digitalprojekt Jahrtausendturm \"to go\"\nProgressive Web-App / Web-App und Content-Management-System",
+    "buyerName": "Natur- und Kulturpark Elbaue GmbH c/o MVGM GmbH",
+    "country": "DEU",
+    "publicationDate": "2026-12-06",
+    "deadline": null,
+    "noticeType": "can-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "63121000"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Die Natur- und Kulturpark Elbaue GmbH beabsichtigt, im Rahmen eines öffentlichen Vergabeverfahrens die Entwicklung, Implementierung, Inbetriebnahme sowie den mehrjährigen Betrieb einer digitalen Museums-App für den Jahrtausendturm im Elbauenpark Magdeburg zu vergeben. Grundlage des Vorhabens ist die Zielsetzung, die Besucherinnen und Besucher des Jahrtausendturms entlang der gesamten Visitor Journey digital zu begleiten – vor, während und nach dem Besuch – und zugleich den Zugang zu den Inhalten der Ausstellung für unterschiedliche Zielgruppen zu erweitern.\nDer Jahrtausendturm befindet sich im Elbauenpark Magdeburg, Tessenowstraße 5a, 39114 Magdeburg. Die Ausstellung erstreckt sich über sechs Ebenen mit rund 8.030 m² Ausstellungsfläche und behandelt rund 6.000 Jahre Menschheits- und Technikgeschichte. Derzeit umfasst die Ausstellung 251 Texttafeln, 120 textile Darstellungen sowie 158 Exponate, von denen 61 interaktiv sind; WLAN steht im Gebäude flächendeckend zur Verfügung.\nGegenstand der Vergabe ist die Entwicklung einer Progressive Web-App (PWA) einschließlich eines Content-Management-Systems (CMS) zur redaktionellen und technischen Verwaltung sämtlicher Inhalte. Die Anwendung soll auf den Endgeräten der Besucherinnen und Besucher ohne Installation nutzbar sein, sowohl auf Android- als auch auf iOS-Geräten funktionieren und responsive auf vollständig HTML5-Standard unterstützenden Browsern und mindestens auf Betriebssystemen wie Microsoft Windows, Apple macOS und Linux laufen.\nDie App soll sowohl Funktionen für die Nutzung außerhalb des Museums als auch für die Nutzung innerhalb des Museums (unterschiedlich) bereitstellen. Dazu zählen insbesondere 360-Grad-Panoramen, Serviceinformationen, mehrsprachige Inhalte, Touren und Rundgänge, Audio-, Video-, Text- und Bildinhalte, QR-Code-basierte Exponataufrufe, Wissensrallyes, Social-Sharing-Funktionen, Feedbackmöglichkeiten, leichte Sprache sowie Screenreader-Unterstützung.\nDas Projekt verfolgt einen ganzheitlichen Vermittlungsansatz. Neben der Informationsvermittlung vor Ort soll die App auch Schließzeiten überbrücken, digitale Zugänge für Schulklassen, Familien, Fachpublikum und mobilitätseingeschränkte Personen schaffen sowie Interaktion, Partizipation und Nachbereitung des Besuchs ermöglichen. Eine, der beispielsweise zielgruppenspezifische, Funktion soll es Pädagogen ermöglichen, bereits vor dem Museumsbesuch eine individuelle Rallye für ihre Schulklasse zusammenzustellen. Über einen eigens generierten Code kann die Rallye anschließend jedem Schüler zur Verfügung gestellt werden. Nach dem Museumsbesuch können die Ergebnisse der einzelnen Schüler individuell ausgewertet werden.\nEin besonderer Fokus liegt auf Nachhaltigkeit, langfristiger Betriebsfähigkeit und Datenhoheit. Zudem sind DSGVO-Konformität, digitale Barrierefreiheit, Änderbarkeit der Software während der Wartungsphase, nachvollziehbare technische Dokumentation sowie eine Absicherung der Weiterentwicklung im Störungs- oder Ausfallfall des Auftragnehmers sicherzustellen.\nDas Briefing ist nach der vorliegenden Leistungsbeschreibung voraussichtlich für Dezember 2026 vorgesehen. Die Fertigstellung soll bis Mitte 2027 erfolgen.",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=4284c5c6-9a93-41b4-9b18-e2064109144f",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=4284c5c6-9a93-41b4-9b18-e2064109144f",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "pub-undert-ra",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "4284c5c6-9a93-41b4-9b18-e2064109144f",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "39114",
+      "city": "Magdeburg"
+    },
+    "source": "oeffentlichevergabe.de"
+  },
+  {
+    "publicationNumber": "OEV-e2db744f-f4dc-4f14-b764-076a3187a652",
+    "title": "IT-Angriffserkennungssysteme",
+    "buyerName": "Kaufmännische Krankenkasse - KKH",
+    "country": "DEU",
+    "publicationDate": "2026-12-06",
+    "deadline": null,
+    "noticeType": "can-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "72000000"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Ziel der Beschaffung ist die Bereitstellung einer modernen, zentral administrierbaren Sicherheitslösung, bei der die Übertragung und Verarbeitung von Daten durch Hersteller oder Dienstleister auf die für Betrieb, Analyse, Schutzfunktion und Support erforderlichen Daten und Metadaten beschränkt wird. Die Leistungsbestandteile sind:  24/7 SOC inklusive Managed Service SIEM / Logging / Monitoring Endpoint Protection / XDR Vulnerability Scanner / Schwachstellenmanagement Implementierung, Integration und Wartung inkl. Schulungen  Die Leistungen umfassen die dauerhafte Überlassung einschließlich Pflege, Support, Wartung sowie die für Einführung, Integration, Betrieb und Schulung erforderlichen Dienstleistungen während der Vertragslaufzeit.",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=e2db744f-f4dc-4f14-b764-076a3187a652",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=e2db744f-f4dc-4f14-b764-076a3187a652",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "koerp-oer-bund",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "e2db744f-f4dc-4f14-b764-076a3187a652",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "30625",
+      "city": "Hannover"
+    },
+    "source": "oeffentlichevergabe.de"
+  },
+  {
+    "publicationNumber": "OEV-1ea08d53-b98b-434d-a82f-09b07b0d7524",
+    "title": "Hämatologiediagnostikgerät",
+    "buyerName": "Stiftung Tierärztliche Hochschule Hannover",
+    "country": "DEU",
+    "publicationDate": "2026-12-06",
+    "deadline": null,
+    "noticeType": "pin-only",
+    "procedureType": null,
+    "cpvCodes": [
+      "38434520"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Die Stiftung Tierärztliche Hochschule Hannover (TiHo) steht für langjährige Kompetenz in der Veterinärmedizin. Sie ist eine bedeutende wissenschaftliche Institution, die moderne Wissenschaft mit universitärer Tradition verbindet.  Im Labor der Klinik für Kleintiere werden hämatologische Untersuchungen sowohl aus Blutproben als auch von Punktaten und Liquor von Patienten aus der Kleintierklinik, der Klinik für Heimtiere, Reptilien und Vögel, der Klinik für Pferde und der Reproduktionsmedizinischen Einheit der Kliniken und von Einsendungsproben im Rahmen der täglichen Routine und im Zusammenhang mit diversen Forschungsaufträgen durchgeführt. Es werden Proben von Hunden, Katzen, Pferden und Eseln, Kaninchen, Meerschweinchen, diversen exotischen Heimtieren (Chinchilla, Degu, etc.) und Wildtieren (Igel, Fuchs, diversen Zootieren, etc.), untersucht. Die Untersuchung von Reptilien- und Vogelblut wird angestrebt. Es wird daher ein Hämatologiediagnostikgerät benötigt, welches die hämatologischen Parameter dieser Tierarten vollautomatisch messen kann. Zu diesem Zweck führt die TiHo derzeit eine Markterkundung nach § 28 Abs. 1 VgV durch. Im Rahmen dieser Markterkundung werden die bestehende Marktsituation bzw. die technisch verfügbaren Systeme analysiert.   Vertragsinhalt soll die Nutzungsüberlassung eines Analysesystems für die Dauer von mindestens 5 Jahren sein. Der Vertrag soll die Überlassung des Gerätes einschließlich Wartung und Service, sowie die benötigte Menge an Reagenzien, Kalibratoren und Kotrollen bei ca. 15.000 - 20.000 Messungen im Jahr beinhalten.  Das System muss 100+ Blutbilder pro Tag ermöglichen und neben der Messung des großen und kleinen Blutbildes Retikulozyten und Normoblasten erkennen. Als Material muss Probenmaterial von folgenden Tierarten bearbeitet werden können:  Hunde, Katzen, Pferde, Esel, Kaninchen, Meerschweinchen, Mäuse, Ratten, Rinder, Schweine, Schafe und Ziegen sowie Zootiere, z.B. Affen, Kamele u.ä..  Eine Option zur Messung von Vogel- und Reptilienblut ist erforderlich.   Zur Durchführung von diversen Studien und Forschungsprojekten muss eine Möglichkeit bestehen, weitere Tierarten zu implementieren.  Das Gerät muss Körperflüssigkeiten wie Liquor, Abdominal- und Thoraxpunktate bearbeiten können.   Besondere Anforderungen bestehen an die Messmethodik, welche dem bestmöglichen momentanen Stand der Technik entsprechen sollte, den Probendurchsatz (Geschwindigkeit) und die Auswert-Software mit der Möglichkeit, Ergebnisse und Grafiken zu exportieren.",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=1ea08d53-b98b-434d-a82f-09b07b0d7524",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=1ea08d53-b98b-434d-a82f-09b07b0d7524",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "stift-oer-land",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "1ea08d53-b98b-434d-a82f-09b07b0d7524",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "30559",
+      "city": "Hannover"
+    },
+    "source": "oeffentlichevergabe.de"
+  },
+  {
     "publicationNumber": "OEV-30db4f4e-a975-408f-aba2-aae475a5370e",
     "title": "Dynamisches Beschaffungssystem \"Sanierung von Wohnungen\" (VOEK 402-22)",
     "buyerName": "Bundesanstalt für Immobilienaufgaben",
@@ -34,39 +133,6 @@
     "performanceLocation": {
       "postalZone": "10623",
       "city": "Berlin"
-    },
-    "source": "oeffentlichevergabe.de"
-  },
-  {
-    "publicationNumber": "OEV-58e43649-6112-479d-bfff-7a327f0047a5",
-    "title": "Digitalprojekt Jahrtausendturm \"to go\"\nProgressive Web-App / Web-App und Content-Management-System",
-    "buyerName": "Natur- und Kulturpark Elbaue GmbH c/o MVGM GmbH",
-    "country": "DEU",
-    "publicationDate": "2026-12-03",
-    "deadline": null,
-    "noticeType": "can-standard",
-    "procedureType": null,
-    "cpvCodes": [
-      "63121000"
-    ],
-    "estimatedValue": null,
-    "currency": null,
-    "description": "Die Natur- und Kulturpark Elbaue GmbH beabsichtigt, im Rahmen eines öffentlichen Vergabeverfahrens die Entwicklung, Implementierung, Inbetriebnahme sowie den mehrjährigen Betrieb einer digitalen Museums-App für den Jahrtausendturm im Elbauenpark Magdeburg zu vergeben. Grundlage des Vorhabens ist die Zielsetzung, die Besucherinnen und Besucher des Jahrtausendturms entlang der gesamten Visitor Journey digital zu begleiten – vor, während und nach dem Besuch – und zugleich den Zugang zu den Inhalten der Ausstellung für unterschiedliche Zielgruppen zu erweitern.\nDer Jahrtausendturm befindet sich im Elbauenpark Magdeburg, Tessenowstraße 5a, 39114 Magdeburg. Die Ausstellung erstreckt sich über sechs Ebenen mit rund 8.030 m² Ausstellungsfläche und behandelt rund 6.000 Jahre Menschheits- und Technikgeschichte. Derzeit umfasst die Ausstellung 251 Texttafeln, 120 textile Darstellungen sowie 158 Exponate, von denen 61 interaktiv sind; WLAN steht im Gebäude flächendeckend zur Verfügung.\nGegenstand der Vergabe ist die Entwicklung einer Progressive Web-App (PWA) einschließlich eines Content-Management-Systems (CMS) zur redaktionellen und technischen Verwaltung sämtlicher Inhalte. Die Anwendung soll auf den Endgeräten der Besucherinnen und Besucher ohne Installation nutzbar sein, sowohl auf Android- als auch auf iOS-Geräten funktionieren und responsive auf vollständig HTML5-Standard unterstützenden Browsern und mindestens auf Betriebssystemen wie Microsoft Windows, Apple macOS und Linux laufen.\nDie App soll sowohl Funktionen für die Nutzung außerhalb des Museums als auch für die Nutzung innerhalb des Museums (unterschiedlich) bereitstellen. Dazu zählen insbesondere 360-Grad-Panoramen, Serviceinformationen, mehrsprachige Inhalte, Touren und Rundgänge, Audio-, Video-, Text- und Bildinhalte, QR-Code-basierte Exponataufrufe, Wissensrallyes, Social-Sharing-Funktionen, Feedbackmöglichkeiten, leichte Sprache sowie Screenreader-Unterstützung.\nDas Projekt verfolgt einen ganzheitlichen Vermittlungsansatz. Neben der Informationsvermittlung vor Ort soll die App auch Schließzeiten überbrücken, digitale Zugänge für Schulklassen, Familien, Fachpublikum und mobilitätseingeschränkte Personen schaffen sowie Interaktion, Partizipation und Nachbereitung des Besuchs ermöglichen. Eine, der beispielsweise zielgruppenspezifische, Funktion soll es Pädagogen ermöglichen, bereits vor dem Museumsbesuch eine individuelle Rallye für ihre Schulklasse zusammenzustellen. Über einen eigens generierten Code kann die Rallye anschließend jedem Schüler zur Verfügung gestellt werden. Nach dem Museumsbesuch können die Ergebnisse der einzelnen Schüler individuell ausgewertet werden.\nEin besonderer Fokus liegt auf Nachhaltigkeit, langfristiger Betriebsfähigkeit und Datenhoheit. Zudem sind DSGVO-Konformität, digitale Barrierefreiheit, Änderbarkeit der Software während der Wartungsphase, nachvollziehbare technische Dokumentation sowie eine Absicherung der Weiterentwicklung im Störungs- oder Ausfallfall des Auftragnehmers sicherzustellen.\nDas Briefing ist nach der vorliegenden Leistungsbeschreibung voraussichtlich für Dezember 2026 vorgesehen. Die Fertigstellung soll bis Mitte 2027 erfolgen.",
-    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=58e43649-6112-479d-bfff-7a327f0047a5",
-    "lotName": null,
-    "awardedTo": null,
-    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=58e43649-6112-479d-bfff-7a327f0047a5",
-    "contractDurationMonths": null,
-    "buyerEmail": null,
-    "buyerLegalType": "pub-undert-ra",
-    "buyerActivity": null,
-    "contractFolderId": null,
-    "internalId": "58e43649-6112-479d-bfff-7a327f0047a5",
-    "procedureCode": null,
-    "accelerated": null,
-    "performanceLocation": {
-      "postalZone": "39114",
-      "city": "Magdeburg"
     },
     "source": "oeffentlichevergabe.de"
   }
