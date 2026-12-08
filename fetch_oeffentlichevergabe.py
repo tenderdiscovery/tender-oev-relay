@@ -91,8 +91,16 @@ KEYWORDS = [
     "Datenraum",
     "Wechseldatenträger",
     "Festplattenverschlüsselung",
-    "IGEL",
-    "Managed File Transfer",
+    # Task #114 (2026-12-08): bare "IGEL" durch "IGEL OS" ersetzt - die bisherige
+    # Wortgrenzen-Absicherung unten loest nur das Substring-Problem (z.B. "igel"
+    # in "Freigelaende"), nicht das Homonym-Problem: "Igel" ist auch das
+    # deutsche Wort fuer das Tier und matcht als VOLLSTAENDIGES Wort in
+    # fachfremden Ausschreibungen (live gegen die TED Search API bestaetigt: 19
+    # bare Treffer/90 Tage, nur 5 echte IGEL-OS-Treffer, Rest u.a. ein
+    # Haematologiegeraet fuer Wildtierblut und Maehroboter-Ausschreibungen).
+    # "IGEL OS" bare liefert dieselben 5 echten Treffer ohne Fehltreffer.
+    "IGEL OS",
+    "Managed File Transfer", "Enterprise File Sync and Share",
     "ESET Endpoint",
     "SIEM/SOC",
     # Added 2026-08-30: DriveLock/idgard/Compliance-Signale keyword-profile
@@ -152,6 +160,40 @@ KEYWORDS = [
     "Hosting in Deutschland",
     "Hosting in der EU",
     "regulierte Branche",
+    # Task #93 (2026-12-02): Wettbewerber-Produktnamen aus dem Frontend-
+    # Scoring-Profil "Wettbewerber" (keyword_api.php) ergaenzt - bisher
+    # fetch-seitig komplett ungefiltert, d.h. eine Ausschreibung, die NUR
+    # einen Konkurrenzbegriff (z.B. "Ivanti") und keinen unserer eigenen
+    # DriveLock/idgard-Begriffe enthaelt, wurde nie abgeholt und konnte vom
+    # Scoring-Profil deshalb auch nie markiert werden (konkret beobachtet:
+    # TED-Notiz 730151-2026, Koeln, Ivanti-Rahmenvertrag). ACHTUNG: "Box",
+    # "SharePoint", "OneDrive", "Dropbox", "Nextcloud", "ownCloud" sind auch
+    # mit Wortgrenzen (\b) als Allgemeinbegriffe riskanter als die anderen,
+    # eindeutigen Produktnamen hier - noch nicht einzeln live gegen diese
+    # Quelle getestet, im Zweifel Treffer mit diesen Begriffen beim
+    # Review kritischer pruefen.
+    "Microsoft Intune", "Microsoft Defender",
+    "Sophos",
+    "Trellix",
+    "Ivanti",
+    "Lumension",
+    "Netwrix Endpoint Protector",
+    "CoSoSys",
+    "itWatch",
+    "Raynet",
+    "WinMagic",
+    "BitTruster",
+    "MagicSword",
+    "ThreatLocker",
+    "Proofpoint",
+    "Rapid7",
+    "FTAPI",
+    "DRACOON",
+    "OneDrive",
+    "ownCloud",
+    "Nextcloud",
+    "Citrix ShareFile",
+    "Tresorit",
 ]
 # Excluded everywhere (live-tested, too generic/fuzzy-matched broadly): DORA,
 # öffentliche Verwaltung, DLP, EFSS, Device Control, Whitelisting, System
@@ -293,6 +335,7 @@ def parse_day_export(zip_bytes):
         country = (buyer.get("organisationCountryCode") or place.get("placePerformanceCountryCode") or "DEU").strip() or "DEU"
 
         notice_id = n.get("noticeIdentifier")
+        notice_version = (n.get("noticeVersion") or "").strip()
         lot_id = primary.get("lotIdentifier") or None
         detail_url = DETAIL_URL_TMPL.format(notice_id=notice_id) + (f"&lotId={lot_id}" if lot_id else "")
 
@@ -302,8 +345,24 @@ def parse_day_export(zip_bytes):
         if m:
             pub_date = m.group(1)
 
+        # Task #99 (Berichtigungs-/Aenderungserkennung): noticeVersion zaehlt
+        # Fassungen EINES noticeIdentifier hoch (verifiziert: bereits Teil des
+        # lokalen Gruppierungs-Keys oben). Bisher ging die Versionsinfo beim
+        # Schreiben von publicationNumber komplett verloren (immer nur
+        # "OEV-{notice_id}"), wodurch eine Berichtigung/Aktualisierung (neue
+        # noticeVersion) beim Merge in run_daily_digest.py als "schon bekannte
+        # publicationNumber" verworfen wurde - eine Berichtigung war also
+        # bisher unsichtbar, nicht nur falsch klassifiziert. Fix: nur die
+        # allererste Fassung (Version "1"/leer) behaelt die alte, kompatible
+        # ID; jede weitere Fassung bekommt eine eigene publicationNumber mit
+        # Versions-Suffix, damit sie ueberhaupt als neuer Datensatz erkannt
+        # wird. correctionKey bleibt fuer ALLE Fassungen gleich (die Basis-ID),
+        # damit run_daily_digest.py sie beim Merge zusammenfuehren kann.
+        is_first_version = notice_version in ("", "1")
+        pub_number = f"OEV-{notice_id}" if is_first_version else f"OEV-{notice_id}-v{notice_version}"
+
         shaped[key] = {
-            "publicationNumber": f"OEV-{notice_id}",
+            "publicationNumber": pub_number,
             "title": title,
             "buyerName": (buyer.get("organisationName") or "").strip() or None,
             "country": country,
@@ -333,6 +392,8 @@ def parse_day_export(zip_bytes):
             "accelerated": None,
             "performanceLocation": {"postalZone": plz, "city": city} if (plz or city) else None,
             "source": "oeffentlichevergabe.de",
+            "correctionKey": f"OEV-{notice_id}",
+            "isCorrectionHint": not is_first_version,
             "_match_blob": match_blob,  # stripped before writing output, used only for KEYWORDS matching below
         }
 
@@ -450,7 +511,13 @@ def main():
             pn = rec["publicationNumber"]
             if pn in existing_ids or pn in seen_ids:
                 continue
-            dup_of = looks_like_cross_source_duplicate(rec, existing)
+            # Task #99: eine Berichtigung (isCorrectionHint=True) hat per Definition
+            # denselben Titel/Beschaffer wie ihre bereits gespeicherte Vorfassung -
+            # looks_like_cross_source_duplicate() ist aber nur fuer ANDERE Quellen
+            # gedacht (siehe Docstring) und wuerde sie hier faelschlich als
+            # Duplikat verwerfen, noch bevor run_daily_digest.py sie ueberhaupt als
+            # Berichtigung verarbeiten kann. Deshalb fuer Berichtigungen ausgelassen.
+            dup_of = None if rec.get("isCorrectionHint") else looks_like_cross_source_duplicate(rec, existing)
             if dup_of:
                 print(f"  SKIP (likely same tender already in dataset as {dup_of} via another source): {pn} -> {rec['title']!r}")
                 continue
