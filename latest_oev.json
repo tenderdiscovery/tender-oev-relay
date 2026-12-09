@@ -1,6 +1,112 @@
 [
   {
-    "publicationNumber": "OEV-4284c5c6-9a93-41b4-9b18-e2064109144f",
+    "publicationNumber": "OEV-a2cd3f76-0ab4-4f44-8b67-1ef3256a5768-v01",
+    "title": "GPU-Server für KI-Inferenz, Netzwerkspeichersystem und Web-Server",
+    "buyerName": "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau",
+    "country": "DEU",
+    "publicationDate": "2026-12-08",
+    "deadline": null,
+    "noticeType": "can-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "48800000",
+      "48821000"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Kauf von fabrikneuer IT-Hardware in drei Losen\nLos 1 GPU-Server für KI-Inferenz\nLos 2 Netzwerkspeichersystem\nLos 3 Web-Server",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=a2cd3f76-0ab4-4f44-8b67-1ef3256a5768",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=a2cd3f76-0ab4-4f44-8b67-1ef3256a5768",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "koerp-oer-land",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "a2cd3f76-0ab4-4f44-8b67-1ef3256a5768",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "67663",
+      "city": "Kaiserslautern"
+    },
+    "source": "oeffentlichevergabe.de",
+    "correctionKey": "OEV-a2cd3f76-0ab4-4f44-8b67-1ef3256a5768",
+    "isCorrectionHint": true
+  },
+  {
+    "publicationNumber": "OEV-b9ac4ca0-0493-4c66-95d3-d79b8ec9fbdf-v01",
+    "title": "Nextcloudlizenzen",
+    "buyerName": "Universität Münster",
+    "country": "DEU",
+    "publicationDate": "2026-12-08",
+    "deadline": null,
+    "noticeType": "can-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "48000000"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Beschaffung von Nextcloud  Lizenzen.",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=b9ac4ca0-0493-4c66-95d3-d79b8ec9fbdf",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=b9ac4ca0-0493-4c66-95d3-d79b8ec9fbdf",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "koerp-oer-land",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "b9ac4ca0-0493-4c66-95d3-d79b8ec9fbdf",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "48149",
+      "city": "Münster"
+    },
+    "source": "oeffentlichevergabe.de",
+    "correctionKey": "OEV-b9ac4ca0-0493-4c66-95d3-d79b8ec9fbdf",
+    "isCorrectionHint": true
+  },
+  {
+    "publicationNumber": "OEV-ffcd45ef-2f39-4af9-bf54-8034f439f47d-v01",
+    "title": "EU-weite Ausschreibung einer Software-Lösung für Security Awareness und Phishing-Simulation",
+    "buyerName": "ITEBO GmbH",
+    "country": "DEU",
+    "publicationDate": "2026-12-08",
+    "deadline": null,
+    "noticeType": "can-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "48000000"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Rahmenvereinbarung einer webbasierten Software-Lösung für Security Awareness und Phishing-Simulation. \nNeben der Bereitstellung der Software wurde ein Deutschsprachiger Support während der Gesamten Laufzeit von 48 Monaten abgefragt.",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=ffcd45ef-2f39-4af9-bf54-8034f439f47d",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=ffcd45ef-2f39-4af9-bf54-8034f439f47d",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "pub-undert",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "ffcd45ef-2f39-4af9-bf54-8034f439f47d",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "49074",
+      "city": "Osnabrück"
+    },
+    "source": "oeffentlichevergabe.de",
+    "correctionKey": "OEV-ffcd45ef-2f39-4af9-bf54-8034f439f47d",
+    "isCorrectionHint": true
+  },
+  {
+    "publicationNumber": "OEV-4284c5c6-9a93-41b4-9b18-e2064109144f-v01",
     "title": "Digitalprojekt Jahrtausendturm \"to go\"\nProgressive Web-App / Web-App und Content-Management-System",
     "buyerName": "Natur- und Kulturpark Elbaue GmbH c/o MVGM GmbH",
     "country": "DEU",
@@ -30,10 +136,12 @@
       "postalZone": "39114",
       "city": "Magdeburg"
     },
-    "source": "oeffentlichevergabe.de"
+    "source": "oeffentlichevergabe.de",
+    "correctionKey": "OEV-4284c5c6-9a93-41b4-9b18-e2064109144f",
+    "isCorrectionHint": true
   },
   {
-    "publicationNumber": "OEV-e2db744f-f4dc-4f14-b764-076a3187a652",
+    "publicationNumber": "OEV-e2db744f-f4dc-4f14-b764-076a3187a652-v01",
     "title": "IT-Angriffserkennungssysteme",
     "buyerName": "Kaufmännische Krankenkasse - KKH",
     "country": "DEU",
@@ -63,39 +171,8 @@
       "postalZone": "30625",
       "city": "Hannover"
     },
-    "source": "oeffentlichevergabe.de"
-  },
-  {
-    "publicationNumber": "OEV-1ea08d53-b98b-434d-a82f-09b07b0d7524",
-    "title": "Hämatologiediagnostikgerät",
-    "buyerName": "Stiftung Tierärztliche Hochschule Hannover",
-    "country": "DEU",
-    "publicationDate": "2026-12-06",
-    "deadline": null,
-    "noticeType": "pin-only",
-    "procedureType": null,
-    "cpvCodes": [
-      "38434520"
-    ],
-    "estimatedValue": null,
-    "currency": null,
-    "description": "Die Stiftung Tierärztliche Hochschule Hannover (TiHo) steht für langjährige Kompetenz in der Veterinärmedizin. Sie ist eine bedeutende wissenschaftliche Institution, die moderne Wissenschaft mit universitärer Tradition verbindet.  Im Labor der Klinik für Kleintiere werden hämatologische Untersuchungen sowohl aus Blutproben als auch von Punktaten und Liquor von Patienten aus der Kleintierklinik, der Klinik für Heimtiere, Reptilien und Vögel, der Klinik für Pferde und der Reproduktionsmedizinischen Einheit der Kliniken und von Einsendungsproben im Rahmen der täglichen Routine und im Zusammenhang mit diversen Forschungsaufträgen durchgeführt. Es werden Proben von Hunden, Katzen, Pferden und Eseln, Kaninchen, Meerschweinchen, diversen exotischen Heimtieren (Chinchilla, Degu, etc.) und Wildtieren (Igel, Fuchs, diversen Zootieren, etc.), untersucht. Die Untersuchung von Reptilien- und Vogelblut wird angestrebt. Es wird daher ein Hämatologiediagnostikgerät benötigt, welches die hämatologischen Parameter dieser Tierarten vollautomatisch messen kann. Zu diesem Zweck führt die TiHo derzeit eine Markterkundung nach § 28 Abs. 1 VgV durch. Im Rahmen dieser Markterkundung werden die bestehende Marktsituation bzw. die technisch verfügbaren Systeme analysiert.   Vertragsinhalt soll die Nutzungsüberlassung eines Analysesystems für die Dauer von mindestens 5 Jahren sein. Der Vertrag soll die Überlassung des Gerätes einschließlich Wartung und Service, sowie die benötigte Menge an Reagenzien, Kalibratoren und Kotrollen bei ca. 15.000 - 20.000 Messungen im Jahr beinhalten.  Das System muss 100+ Blutbilder pro Tag ermöglichen und neben der Messung des großen und kleinen Blutbildes Retikulozyten und Normoblasten erkennen. Als Material muss Probenmaterial von folgenden Tierarten bearbeitet werden können:  Hunde, Katzen, Pferde, Esel, Kaninchen, Meerschweinchen, Mäuse, Ratten, Rinder, Schweine, Schafe und Ziegen sowie Zootiere, z.B. Affen, Kamele u.ä..  Eine Option zur Messung von Vogel- und Reptilienblut ist erforderlich.   Zur Durchführung von diversen Studien und Forschungsprojekten muss eine Möglichkeit bestehen, weitere Tierarten zu implementieren.  Das Gerät muss Körperflüssigkeiten wie Liquor, Abdominal- und Thoraxpunktate bearbeiten können.   Besondere Anforderungen bestehen an die Messmethodik, welche dem bestmöglichen momentanen Stand der Technik entsprechen sollte, den Probendurchsatz (Geschwindigkeit) und die Auswert-Software mit der Möglichkeit, Ergebnisse und Grafiken zu exportieren.",
-    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=1ea08d53-b98b-434d-a82f-09b07b0d7524",
-    "lotName": null,
-    "awardedTo": null,
-    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=1ea08d53-b98b-434d-a82f-09b07b0d7524",
-    "contractDurationMonths": null,
-    "buyerEmail": null,
-    "buyerLegalType": "stift-oer-land",
-    "buyerActivity": null,
-    "contractFolderId": null,
-    "internalId": "1ea08d53-b98b-434d-a82f-09b07b0d7524",
-    "procedureCode": null,
-    "accelerated": null,
-    "performanceLocation": {
-      "postalZone": "30559",
-      "city": "Hannover"
-    },
-    "source": "oeffentlichevergabe.de"
+    "source": "oeffentlichevergabe.de",
+    "correctionKey": "OEV-e2db744f-f4dc-4f14-b764-076a3187a652",
+    "isCorrectionHint": true
   }
 ]
