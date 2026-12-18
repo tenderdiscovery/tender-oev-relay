@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "publicationNumber": "OEV-66725899-204a-4e6a-9ca8-ae899d84b6a4-v01",
+    "title": "Microsoft Plattform bezogene Softwarebereitstellungs-Services - Paketierung und Qualitätssicherung",
+    "buyerName": "Land Hessen, vertreten durch die Hessische Zentrale für Datenverarbeitung",
+    "country": "DEU",
+    "publicationDate": "2026-12-17",
+    "deadline": null,
+    "noticeType": "can-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "72000000"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Unterstützungsleistungen für Microsoft Plattform bezogene Softwarebereitstellungs-Services - Paketierung und Qualitätssicherung (Technologien: MS Con-figMgr, MS Windows, MS Bitlocker, MS Office) in 3 Losen",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=66725899-204a-4e6a-9ca8-ae899d84b6a4",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=66725899-204a-4e6a-9ca8-ae899d84b6a4",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "omu-lbeh",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "66725899-204a-4e6a-9ca8-ae899d84b6a4",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "65185",
+      "city": "Wiesbaden"
+    },
+    "source": "oeffentlichevergabe.de",
+    "correctionKey": "OEV-66725899-204a-4e6a-9ca8-ae899d84b6a4",
+    "isCorrectionHint": true
+  }
+]
