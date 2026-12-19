@@ -1,5 +1,40 @@
 [
   {
+    "publicationNumber": "OEV-d7a4e70b-e1b3-41f2-a3fb-c0b824e32ee0-v01",
+    "title": "Rahmenvereinbarung über den Bezug von Microsoft-Lizenzen einschließlich Beratungs- und Unterstützungsleistungen",
+    "buyerName": "Landratsamt Main-Tauber-Kreis",
+    "country": "DEU",
+    "publicationDate": "2026-12-18",
+    "deadline": null,
+    "noticeType": "can-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "48000000"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Ziel der Ausschreibung ist der Abschluss einer Rahmenvereinbarung mit einem, während der gesamten Vertragslaufzeit für CSP und für Select Plus BMI mit einem autorisierten Microsoft-Handelspartner für die Bereitstellung von MS 365 Lizenzen, Software Assurance bestehender Lizenzen und Beratungs- und Unterstützungsleistungen im Umfeld von MS – Produkten.\nDie Rahmenvereinbarung hat eine Grundlaufzeit von 36 Monaten und eine einmalige Verlängerungsoption von 12 Monaten auf maximal 48 Monate. Die Rahmenvereinbarung verlängert sich automatisch, wenn der AG nicht 8 Wochen vor Ablauf der Grundlaufzeit schriftlich anzeigt, dass keine Verlängerung gewünscht wird. \nFolgende Leistungen sollen über das Bezugsmodell Cloud Solution Provider (CSP) beschafft werden:\n• Microsoft 365 E5 EEA (no Teams) - 3 year \n• Microsoft Intune Plan 1 \n• Visio Plan 2 \n• Microsoft Defender for Endpoint Server\n• Microsoft Defender Suite Add-on FLW \n• Microsoft 365 F3 EEA \nDes Weiteren sollen über das Bezugsmodell Select Plus folgende Leistungen im Rahmen eines Beitritts zum BMI-Rahmenvertrag beschafft werden:\n• SQL Server Standard 2 Core LSA \n• SQL Server Standard 2 Core SA \n• RDS User CAL SA\n• Windows Server Datacenter 2 Core SA\n• Exchange Server Standard LSA\nNeben den Microsoft-Lizenzen sollen noch Beratungs- und Unterstützungsleistungen durch den Auftragnehmer erbracht werden",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=d7a4e70b-e1b3-41f2-a3fb-c0b824e32ee0",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=d7a4e70b-e1b3-41f2-a3fb-c0b824e32ee0",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "kommun-beh",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "d7a4e70b-e1b3-41f2-a3fb-c0b824e32ee0",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "97941",
+      "city": "Tauberbischofsheim"
+    },
+    "source": "oeffentlichevergabe.de",
+    "correctionKey": "OEV-d7a4e70b-e1b3-41f2-a3fb-c0b824e32ee0",
+    "isCorrectionHint": true
+  },
+  {
     "publicationNumber": "OEV-66725899-204a-4e6a-9ca8-ae899d84b6a4-v01",
     "title": "Microsoft Plattform bezogene Softwarebereitstellungs-Services - Paketierung und Qualitätssicherung",
     "buyerName": "Land Hessen, vertreten durch die Hessische Zentrale für Datenverarbeitung",
