@@ -1,5 +1,43 @@
 [
   {
+    "publicationNumber": "OEV-47e930af-9a96-44ee-acb8-b0ce824b960d-v01",
+    "title": "Future Workplace - Device as a Service - im Rahmen eines Managed-Service-Vertrages",
+    "buyerName": "Kaufmännische Krankenkasse - KKH",
+    "country": "DEU",
+    "publicationDate": "2026-12-19",
+    "deadline": null,
+    "noticeType": "cn-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "30200000",
+      "30213100",
+      "32232000",
+      "72514000"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Die KKH erneuert im Projekt \"Future Workplace\" ihre IT-Arbeitsplatzausstattung an den bundesweiten Standorten und im Homeoffice. Der Managed-Service-Vertrag umfasst die Bereitstellung und Überlassung der Ausstattung, den Rollout, die laufende Betreuung einschließlich Asset-Management sowie die Rücknahme der Geräte.",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=47e930af-9a96-44ee-acb8-b0ce824b960d",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=47e930af-9a96-44ee-acb8-b0ce824b960d",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "koerp-oer-bund",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "47e930af-9a96-44ee-acb8-b0ce824b960d",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "30625",
+      "city": "Hannover"
+    },
+    "source": "oeffentlichevergabe.de",
+    "correctionKey": "OEV-47e930af-9a96-44ee-acb8-b0ce824b960d",
+    "isCorrectionHint": true
+  },
+  {
     "publicationNumber": "OEV-d7a4e70b-e1b3-41f2-a3fb-c0b824e32ee0-v01",
     "title": "Rahmenvereinbarung über den Bezug von Microsoft-Lizenzen einschließlich Beratungs- und Unterstützungsleistungen",
     "buyerName": "Landratsamt Main-Tauber-Kreis",
