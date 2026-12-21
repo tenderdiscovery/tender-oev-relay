@@ -1,5 +1,40 @@
 [
   {
+    "publicationNumber": "OEV-97dfc0b5-5814-4d27-9861-da69b160a49a-v01",
+    "title": "Softwarelösung BitLocker Schlüsselverwaltung",
+    "buyerName": "Landeshauptstadt Stuttgart, Haupt- und Personalamt, Abt. Allgemeiner Service, Zentraler Einkauf",
+    "country": "DEU",
+    "publicationDate": "2026-12-20",
+    "deadline": null,
+    "noticeType": "can-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "48000000"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Beschaffung einer Softwarelösung zur BitLocker-Schlüsselverwaltung mit PreBoot Authentifizierung",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=97dfc0b5-5814-4d27-9861-da69b160a49a",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=97dfc0b5-5814-4d27-9861-da69b160a49a",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "kommun-beh",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "97dfc0b5-5814-4d27-9861-da69b160a49a",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "70173",
+      "city": "Stuttgart"
+    },
+    "source": "oeffentlichevergabe.de",
+    "correctionKey": "OEV-97dfc0b5-5814-4d27-9861-da69b160a49a",
+    "isCorrectionHint": true
+  },
+  {
     "publicationNumber": "OEV-47e930af-9a96-44ee-acb8-b0ce824b960d-v01",
     "title": "Future Workplace - Device as a Service - im Rahmen eines Managed-Service-Vertrages",
     "buyerName": "Kaufmännische Krankenkasse - KKH",
@@ -70,41 +105,6 @@
     },
     "source": "oeffentlichevergabe.de",
     "correctionKey": "OEV-d7a4e70b-e1b3-41f2-a3fb-c0b824e32ee0",
-    "isCorrectionHint": true
-  },
-  {
-    "publicationNumber": "OEV-66725899-204a-4e6a-9ca8-ae899d84b6a4-v01",
-    "title": "Microsoft Plattform bezogene Softwarebereitstellungs-Services - Paketierung und Qualitätssicherung",
-    "buyerName": "Land Hessen, vertreten durch die Hessische Zentrale für Datenverarbeitung",
-    "country": "DEU",
-    "publicationDate": "2026-12-17",
-    "deadline": null,
-    "noticeType": "can-standard",
-    "procedureType": null,
-    "cpvCodes": [
-      "72000000"
-    ],
-    "estimatedValue": null,
-    "currency": null,
-    "description": "Unterstützungsleistungen für Microsoft Plattform bezogene Softwarebereitstellungs-Services - Paketierung und Qualitätssicherung (Technologien: MS Con-figMgr, MS Windows, MS Bitlocker, MS Office) in 3 Losen",
-    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=66725899-204a-4e6a-9ca8-ae899d84b6a4",
-    "lotName": null,
-    "awardedTo": null,
-    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=66725899-204a-4e6a-9ca8-ae899d84b6a4",
-    "contractDurationMonths": null,
-    "buyerEmail": null,
-    "buyerLegalType": "omu-lbeh",
-    "buyerActivity": null,
-    "contractFolderId": null,
-    "internalId": "66725899-204a-4e6a-9ca8-ae899d84b6a4",
-    "procedureCode": null,
-    "accelerated": null,
-    "performanceLocation": {
-      "postalZone": "65185",
-      "city": "Wiesbaden"
-    },
-    "source": "oeffentlichevergabe.de",
-    "correctionKey": "OEV-66725899-204a-4e6a-9ca8-ae899d84b6a4",
     "isCorrectionHint": true
   }
 ]
