@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "publicationNumber": "OEV-97dfc0b5-5814-4d27-9861-da69b160a49a-v01",
+    "title": "Softwarelösung BitLocker Schlüsselverwaltung",
+    "buyerName": "Landeshauptstadt Stuttgart, Haupt- und Personalamt, Abt. Allgemeiner Service, Zentraler Einkauf",
+    "country": "DEU",
+    "publicationDate": "2026-12-20",
+    "deadline": null,
+    "noticeType": "can-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "48000000"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Beschaffung einer Softwarelösung zur BitLocker-Schlüsselverwaltung mit PreBoot Authentifizierung",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=97dfc0b5-5814-4d27-9861-da69b160a49a",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=97dfc0b5-5814-4d27-9861-da69b160a49a",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "kommun-beh",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "97dfc0b5-5814-4d27-9861-da69b160a49a",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "70173",
+      "city": "Stuttgart"
+    },
+    "source": "oeffentlichevergabe.de",
+    "correctionKey": "OEV-97dfc0b5-5814-4d27-9861-da69b160a49a",
+    "isCorrectionHint": true
+  }
+]
