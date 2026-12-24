@@ -1,37 +1,109 @@
 [
   {
-    "publicationNumber": "OEV-97dfc0b5-5814-4d27-9861-da69b160a49a-v01",
-    "title": "Softwarelösung BitLocker Schlüsselverwaltung",
-    "buyerName": "Landeshauptstadt Stuttgart, Haupt- und Personalamt, Abt. Allgemeiner Service, Zentraler Einkauf",
+    "publicationNumber": "OEV-e4003d94-dc2e-46de-b5c7-2a45d74acdf3-v01",
+    "title": "GreenShield VS Mail Rahmenvereinbarung",
+    "buyerName": "Kommunales Rechenzentrum Niederrhein",
     "country": "DEU",
-    "publicationDate": "2026-12-20",
+    "publicationDate": "2026-12-23",
     "deadline": null,
     "noticeType": "can-standard",
     "procedureType": null,
     "cpvCodes": [
-      "48000000"
+      "48730000"
     ],
     "estimatedValue": null,
     "currency": null,
-    "description": "Beschaffung einer Softwarelösung zur BitLocker-Schlüsselverwaltung mit PreBoot Authentifizierung",
-    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=97dfc0b5-5814-4d27-9861-da69b160a49a",
+    "description": "I. Allgemein\nIm Kommunalen Rechenzentrum Niederrhein (nachfolgend „Auftraggeber“) und bei den Anwendern des Zweckverbands besteht die Notwendigkeit, den sicheren Austausch schutzbedürftiger Informationen zu gewährleisten. Dies betrifft insbesondere Informationen, die im Geheimhaltungsbereich „VS – Nur für den Dienstgebrauch („VS-NfD“)“ verarbeitet oder übermittelt werden.  Zur Vereinheitlichung und Absicherung der Kommunikationswege soll eine zentrale Lösung für die Verschlüsselung von E-Mails, welche vom BSI für die Übermittlung von E-Mails auf dem Niveau VS-NfD zugelassen ist, eingeführt werden.\n\nDie Beschaffung erfolgt im Wege einer Rahmenvereinbarung. Der Auftraggeber ist in diesem Zusammenhang berechtigt, für die in Anlage 1 („Aufstellung Nutzungsberechtigte“) genannten Stellen die entsprechenden Produkte und Leistungen abzurufen. Die Mindestabnahmemenge beläuft sich auf 500 Lizenzen.\n\nII. Lizenz und Wartung\nDer Auftragnehmer stellt dem Auftraggeber sowie den in Anlage 1 genannten Ver-bandsanwendern sämtliche Lizenzen, Pflege- und Dienstleistungen gem. Preisblatt (vgl. Anlage 4) auf Abruf zur Verfügung. Der Auftraggeber führt die Abrufe gesammelt für seine Verbandsanwender über ein SAP-Bestellsystem unter Angabe des Angebots des Auftragnehmers durch. \n\nDes Weiteren garantiert der Auftragnehmer, dass die Maintenance von im Vorfeld (vor Zuschlagserteilung dieser Rahmenvereinbarung) beschaffter Lizenzen der Verbands-anwender (vgl. Anlage 1) nach Ablauf der vereinbarten Maintenance mit in den Rah-menvertrag aufgenommen, und zu den rabattierten Preisen abgerechnet werden. Vo-raussetzung für dieses Vorgehen ist eine entsprechende Lizenzübertragung durch den Verbandsanwender an das KRZN. \n\nIII. 2nd-Level-Support\nDer Auftraggeber wird ab dem Jahr 2026 die Verschlüsselung von Mails auf dem Niveau VS-NfD bei sich und den 46 Anwenderkommunen einführen müssen. Den 1st-Level Support für die in An-lage 1 genannten Verbandsanwender übernimmt der Auftraggeber selbst. Der 2nd-Level-Support durch den Auftragnehmer an den Auftraggeber hat in deutscher Sprache von montags bis freitags zwischen 08:00 und 17:00 Uhr (Servicebereitschaftszeiten) mit Ausnahme der gesetzlichen Feier-tage zu erfolgen. \n\nIV. Schulungen (Dienstleistung)\nDer Auftragnehmer hat die Schulungen online oder vor-Ort in deutscher Sprache zu erbringen, je nach jeweiliger Anforderung des Auftraggebers. Die Anzahl der Teilnehmer je Schulung wird sich auf bis zu 14 Mitarbeiter/innen belaufen. Der Auftragnehmer muss in der Lage sein, Schulungen an bis zu 2 aufeinanderfolgenden Tagen mit jeweils 8 Stunden durchzuführen. Der Auftraggeber wird den Auftragnehmer zwecks Themen und Terminierung (Zeitplan) rechtzeitig, spätestens 14 Werktage vor der Schulung, informieren.\n\nV. Dienstleistungen \nDer Auftragnehmer unterstütz den Auftraggeber bei Bedarf u. a. mit folgenden Dienstleistungen:\n• Implementierungs- und Integrationsberatung: Nahtlose Anbindung der Software als Plug-In an bestehende E-Mail-Clients wie z.B. HCL Notes sowie Einbindung in die lokale Client- und Server-Infrastruktur.\n• PKI- und Zertifikatsmanagement: Konzeption, Aufbau und Anbindung einer VS-NfD-konformen Public-Key-Infrastruktur (PKI) zur Ausstellung, Verteilung und Verwaltung der benötigten digitalen Zertifikate und Schlüssel.\n• Rollout- und Migrationsunterstützung: Begleitung bei der schrittweisen Verteilung der Software an eine große Anzahl von Anwendern (z. B. über Softwareverteilungssysteme).\n• Schulung und Admin-Training: Durchführung von Administrator-Workshops für den lau-fenden Betrieb sowie zielgruppenspezifischen Anwenderschulungen, um die korrekte und benutzerfreundliche Handhabung der Ende-zu-Ende-Verschlüsselung sicherzustellen.\n• Compliance- und Sicherheitsberatung (VS-NfD): Überprüfung der Betriebsumgebung auf Einhaltung der BSI-Vorgaben und der spezifischen Einsatz- und Betriebsbedingungen für Verschlusssachen.\n\nFür detaillierte Informationen wird auf Anlage 2 Leistungsbeschreibung verwiesen.",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=e4003d94-dc2e-46de-b5c7-2a45d74acdf3",
     "lotName": null,
     "awardedTo": null,
-    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=97dfc0b5-5814-4d27-9861-da69b160a49a",
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=e4003d94-dc2e-46de-b5c7-2a45d74acdf3",
     "contractDurationMonths": null,
     "buyerEmail": null,
     "buyerLegalType": "kommun-beh",
     "buyerActivity": null,
     "contractFolderId": null,
-    "internalId": "97dfc0b5-5814-4d27-9861-da69b160a49a",
+    "internalId": "e4003d94-dc2e-46de-b5c7-2a45d74acdf3",
     "procedureCode": null,
     "accelerated": null,
     "performanceLocation": {
-      "postalZone": "70173",
-      "city": "Stuttgart"
+      "postalZone": "47475",
+      "city": "Kamp-Lintfort"
     },
     "source": "oeffentlichevergabe.de",
-    "correctionKey": "OEV-97dfc0b5-5814-4d27-9861-da69b160a49a",
+    "correctionKey": "OEV-e4003d94-dc2e-46de-b5c7-2a45d74acdf3",
+    "isCorrectionHint": true
+  },
+  {
+    "publicationNumber": "OEV-64bf69e8-1e6c-4128-91f9-d256696fd36a-v01",
+    "title": "Verlängerung / Erweiterung ivanti EPMM Lizenzen",
+    "buyerName": "Essener Systemhaus",
+    "country": "DEU",
+    "publicationDate": "2026-12-23",
+    "deadline": null,
+    "noticeType": "can-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "48000000",
+      "48730000"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Das Essener Systemhaus (ESH), als eigenbetriebsähnliche Einrichtung und IT-Dienstleister der kreisfreien Stadt Essen, beabsichtigt die Beschaffung (Verlängerung/Erweiterung) von ivanti EPMM Lizenzen",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=64bf69e8-1e6c-4128-91f9-d256696fd36a",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=64bf69e8-1e6c-4128-91f9-d256696fd36a",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "kommun-beh",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "64bf69e8-1e6c-4128-91f9-d256696fd36a",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "45145",
+      "city": "Essen"
+    },
+    "source": "oeffentlichevergabe.de",
+    "correctionKey": "OEV-64bf69e8-1e6c-4128-91f9-d256696fd36a",
+    "isCorrectionHint": true
+  },
+  {
+    "publicationNumber": "OEV-01a29895-c3ab-4860-a1ca-361f34bc4110-v01",
+    "title": "Studentenwerk Leipzig, Sanierung Studentenwohnheim Philipp-Rosenthal-Straße 33, Leipzig",
+    "buyerName": "Studentenwerk Leipzig A.ö.R.",
+    "country": "DEU",
+    "publicationDate": "2026-12-23",
+    "deadline": null,
+    "noticeType": "cn-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "45200000",
+      "45214700"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Studentenwerk Leipzig, Sanierung Studentenwohnheim Philipp-Rosenthal-Straße 33, Leipzig",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=01a29895-c3ab-4860-a1ca-361f34bc4110",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=01a29895-c3ab-4860-a1ca-361f34bc4110",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "anst-oer-land",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "01a29895-c3ab-4860-a1ca-361f34bc4110",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "04109",
+      "city": "Leipzig"
+    },
+    "source": "oeffentlichevergabe.de",
+    "correctionKey": "OEV-01a29895-c3ab-4860-a1ca-361f34bc4110",
     "isCorrectionHint": true
   }
 ]
