@@ -1,1 +1,51 @@
-[]
+[
+  {
+    "publicationNumber": "OEV-628d8ee5-0f4e-4929-a8bf-15457eaeebbf-v01",
+    "title": "Beschaffung Hardware Bildungseinrichtungen 2026",
+    "buyerName": "Bezirk Oberbayern",
+    "country": "DEU",
+    "publicationDate": "2026-12-30",
+    "deadline": null,
+    "noticeType": "can-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "30200000",
+      "30213000",
+      "30213100",
+      "30213200",
+      "30213300",
+      "30231300",
+      "30231320",
+      "30232100",
+      "30232140",
+      "30237200",
+      "30237450",
+      "32232000",
+      "32321200",
+      "38520000",
+      "38652120"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "Gegenstand der Leistung ist die Beschaffung von Hardware und dazugehörigem IT-Equipment für die Bildungseinrichtungen des Bezirks Oberbayern \n\nDie Lieferung hat spätestens zwei Wochen nach Zuschlagserteilung zu erfolgen",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=628d8ee5-0f4e-4929-a8bf-15457eaeebbf",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=628d8ee5-0f4e-4929-a8bf-15457eaeebbf",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "koerp-oer-kommun",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "628d8ee5-0f4e-4929-a8bf-15457eaeebbf",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "80538",
+      "city": "München"
+    },
+    "source": "oeffentlichevergabe.de",
+    "correctionKey": "OEV-628d8ee5-0f4e-4929-a8bf-15457eaeebbf",
+    "isCorrectionHint": true
+  }
+]
