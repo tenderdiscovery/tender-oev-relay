@@ -1,5 +1,40 @@
 [
   {
+    "publicationNumber": "OEV-03fe165a-39fa-45b9-9e19-b8284f0cc006-v01",
+    "title": "10045490-Rahmenvereinbarung Werkbank Digitaler Arbeitsplatz (Technische Beratung und Konfiguration Client Systeme)",
+    "buyerName": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH",
+    "country": "DEU",
+    "publicationDate": "2026-12-31",
+    "deadline": null,
+    "noticeType": "cn-standard",
+    "procedureType": null,
+    "cpvCodes": [
+      "72000000"
+    ],
+    "estimatedValue": null,
+    "currency": null,
+    "description": "??Die Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH betreibt eine weltweit verteilte IT-Infrastruktur zur Unterstützung ihrer Geschäftsprozesse und der Zusammenarbeit ihrer Mitarbeitenden in Deutschland und zahlreichen Partnerländern. \n\n?Ein wesentlicher Bestandteil dieser Infrastruktur ist der digitale Arbeitsplatz, der den Mitarbeitenden einen sicheren, standardisierten und standortunabhängigen Zugang zu den benötigten IT-Systemen und Anwendungen ermöglicht. \n\n?Die Gruppe D360 \"Digitaler Arbeitsplatz - Clients\" verantwortet die zentrale Verwaltung und Konfiguration der weltweit eingesetzten Client-Systeme. Hierzu gehören insbesondere Endgeräte mit den Betriebssystemen Windows, iOS und Android. \n\n?Die Verwaltung der Client-Systeme wurde in den vergangenen Jahren von einer überwiegend lokal betriebenen Infrastruktur auf cloudbasierte Microsoft-Technologien umgestellt. Die bestehende IT-Umgebung umfasst insbesondere Microsoft Intune beziehungsweise Endpoint Manager, Microsoft Azure, Microsoft 365 sowie weitere Technologien zur zentralen Geräteverwaltung, Softwarebereitstellung, Konfiguration und Absicherung der Endgeräte. \n\n?Die Client-Infrastruktur basiert im Windows-Bereich auf Windows 11 und ist in die übergreifende Microsoft-365-Umgebung der GIZ integriert. Aufgrund der weltweiten Verteilung der Endgeräte und der unterschiedlichen technischen Rahmenbedingungen bestehen besondere Anforderungen an die Standardisierung, Automatisierung, Verfügbarkeit und Sicherheit der eingesetzten Systeme. \n\n?Die kontinuierliche Weiterentwicklung der Client-Infrastruktur erfolgt unter Berücksichtigung der Anforderungen der Informationssicherheit, insbesondere der ISO 27001 und des BSI IT-Grundschutzes. \n\n?Ziel ist es, den digitalen Arbeitsplatz der GIZ langfristig sicher, zuverlässig und effizient zu betreiben und an sich verändernde technische und organisatorische Anforderungen anzupassen.",
+    "originalUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=03fe165a-39fa-45b9-9e19-b8284f0cc006",
+    "lotName": null,
+    "awardedTo": null,
+    "documentsUrl": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=03fe165a-39fa-45b9-9e19-b8284f0cc006",
+    "contractDurationMonths": null,
+    "buyerEmail": null,
+    "buyerLegalType": "pub-undert-cga",
+    "buyerActivity": null,
+    "contractFolderId": null,
+    "internalId": "03fe165a-39fa-45b9-9e19-b8284f0cc006",
+    "procedureCode": null,
+    "accelerated": null,
+    "performanceLocation": {
+      "postalZone": "65760",
+      "city": "Eschborn"
+    },
+    "source": "oeffentlichevergabe.de",
+    "correctionKey": "OEV-03fe165a-39fa-45b9-9e19-b8284f0cc006",
+    "isCorrectionHint": true
+  },
+  {
     "publicationNumber": "OEV-628d8ee5-0f4e-4929-a8bf-15457eaeebbf-v01",
     "title": "Beschaffung Hardware Bildungseinrichtungen 2026",
     "buyerName": "Bezirk Oberbayern",
